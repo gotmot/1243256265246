@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивная страница</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            p {
+                font-size: 0.9rem;
+            }
+
+            button {
+                width: 100%;
+                padding: 15px;
+                font-size: 1.1rem;
+            }
+
+            img {
+                max-width: 100%;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            p {
+                font-size: 1.1rem;
+            }
+
+            button {
+                width: 250px;
+                min-height: 50px;
+            }
+
+            img {
+                max-width: 80%;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                text-align: center;
+            }
+
+            h1, p {
+                text-align: center;
+            }
+
+            button {
+                display: block;
+                margin: 0 auto;
+                width: 300px;
+            }
+
+            img {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Добро пожаловать на нашу страницу</h1>
+        <p>Это пример адаптивной веб-страницы, которая корректно отображается на разных устройствах: мобильных телефонах, планшетах и десктопах. Мы позаботились о том, чтобы контент был удобным для чтения и взаимодействия в любом разрешении экрана.</p>
+        <img src="https://via.placeholder.com/800x400" alt="Адаптивное изображение">
+        <button>Нажми меня</button>
+    </div>
+</body>
+</html>
